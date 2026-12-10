@@ -141,3 +141,8 @@ section {
 .settliste li:not(:last-child)::after {
     content: ", ";
 }
+
+/* Lenker i brødtekst skal kunne skilles fra teksten uten farge */
+.content p a {
+    text-decoration: underline;
+}
