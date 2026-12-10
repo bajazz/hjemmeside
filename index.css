@@ -60,6 +60,7 @@ section {
 
 .bilde img {
     width: 90%;
+    height: auto;
     align-self: center;
 }
 
@@ -123,4 +124,20 @@ section {
     .footer .kort-tekst {
         display: inline;
     }
+}
+
+/* SETTLISTE */
+
+.settliste {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.settliste li {
+    display: inline;
+}
+
+.settliste li:not(:last-child)::after {
+    content: ", ";
 }
