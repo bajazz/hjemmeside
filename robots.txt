@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bajazz-bigband.com/sitemap.xml
