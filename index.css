@@ -146,3 +146,61 @@ section {
 .content p a {
     text-decoration: underline;
 }
+
+/* UNDERSIDER (anledninger) */
+
+@media (min-width: 500px) {
+    .header.header-liten {
+        min-height: 220px;
+    }
+}
+
+/* Brødtekst på undersider i samme størrelse som forsiden */
+.underside section p:not(.lead),
+.underside section li,
+.underside details p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.breadcrumb {
+    background: none;
+    padding: 15px 0 0;
+    margin-bottom: 0;
+}
+
+.anledninger li {
+    margin-bottom: 5px;
+}
+
+details {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+}
+
+details summary {
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+details p {
+    margin: 10px 0 0;
+}
+
+.cta {
+    background: #f5f5f5;
+    padding: 20px 25px 25px;
+    border-radius: 4px;
+}
+
+.btn-primary {
+    background-color: black;
+    border-color: black;
+}
+
+/* Plassholdere i utkast: må fylles inn før publisering */
+mark.utkast {
+    background: #fff3a0;
+    padding: 0 3px;
+}
